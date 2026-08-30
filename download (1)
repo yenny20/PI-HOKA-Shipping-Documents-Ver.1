@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+*.xlsx.bak
+/output/
+*.generated.xlsx
+sample_output_*.xlsx
